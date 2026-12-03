@@ -1,87 +1,94 @@
 <!DOCTYPE html>
 <html lang="ar" dir="rtl">
+
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<link rel="alternate" hreflang="en" href="index.html">
-<link rel="alternate" hreflang="de" href="de.html">
-<link rel="alternate" hreflang="ar" href="ar.html">
-<link rel="alternate" hreflang="x-default" href="index.html">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link rel="stylesheet" href="assets/style.css">
-<title>لايت هاوس برلين</title>
-<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Caveat:wght@500;600&family=Cairo:wght@400;600;700&display=swap" rel="stylesheet">
-<style>
-/* Language switcher only – assets/style.css is untouched */
-.lang-switcher{position:fixed;top:max(14px,env(safe-area-inset-top));inset-inline-end:14px;z-index:1000;display:flex;gap:2px;padding:4px;border-radius:999px;background:rgba(255,255,255,.88);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);box-shadow:0 2px 10px rgba(0,0,0,.18);font:600 14px/1 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
-.lang-switcher a{display:flex;align-items:center;justify-content:center;min-width:44px;min-height:36px;padding:0 12px;border-radius:999px;color:#1a1a1a;text-decoration:none;transition:background .15s,color .15s}
-.lang-switcher a:hover{background:rgba(0,0,0,.08)}
-.lang-switcher a:focus-visible{outline:2px solid #1a1a1a;outline-offset:2px}
-.lang-switcher a[aria-current="page"]{background:#1a1a1a;color:#fff;pointer-events:none}
-html[lang="ar"] body,html[lang="ar"] body *{font-family:"Cairo",system-ui,sans-serif}
-</style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="alternate" hreflang="en" href="index.html">
+    <link rel="alternate" hreflang="de" href="de.html">
+    <link rel="alternate" hreflang="ar" href="ar.html">
+    <link rel="alternate" hreflang="x-default" href="index.html">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="assets/style.css">
+    <link rel="stylesheet" href="assets/slideshow.css">
+    <title>Lighthouse Berlin</title>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700&family=Caveat:wght@500;600&family=Cairo:wght@400;600;700&display=swap"
+        rel="stylesheet">
+    <link rel="icon" type="image/png" href="assets/img/favicon.png">
+
 </head>
+
 <body>
 
-<nav class="lang-switcher" aria-label="اللغة">
-  <a href="index.html" lang="en" hreflang="en">EN</a>
-  <a href="german.html" lang="de" hreflang="de">DE</a>
-  <a href="arabic.html" lang="ar" hreflang="ar" aria-current="page">عربي</a>
-</nav>
+    <div class="bg-slideshow" aria-hidden="true">
+        <div class="bg-slide is-active" style="background-image:url('assets/img/1.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/2.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/3.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/4.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/5.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/6.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/7.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/8.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/9.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/10.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/11.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/12.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/13.jpeg')"></div>
+        <div class="bg-slide" style="background-image:url('assets/img/14.jpeg')"></div>
+    </div>
 
-<section class="hero">
-  <div class="hero-content">
-    <h1>Lighthouse Berlin</h1>
-    <p class="tagline">مجموعة من الأشخاص من ثقافات متعددة ينشرون نور التفاهم بين الثقافات</p>
+    <nav class="lang-switcher" aria-label="اللغة">
+        <a href="/" lang="en" hreflang="en">EN</a>
+        <a href="german.html" lang="de" hreflang="de">DE</a>
+        <a href="arabic.html" lang="ar" hreflang="ar" aria-current="page">عربي</a>
+    </nav>
 
-    <p class="section-label">مهمتنا:</p>
-    <p class="statement">إنشاء مساحات ولقاءات وفعاليات آمنة ومرحِّبة بين الثقافات، تساعد الناس على النموّ في فهم بعضهم بعضًا وتقدير بعضهم بعضًا، مهما اختلفت ثقافاتهم.</p>
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Lighthouse Berlin</h1>
+            <p class="tagline">مجموعة من الأشخاص من ثقافات متعددة ينشرون نور التفاهم بين الثقافات</p>
 
-    <p class="section-label">رؤيتنا:</p>
-    <p class="statement">في كل حيّ (Bezirk) من أحياء برلين، نعمل على أن تنشأ شراكات يرحّب فيها غير الألمان والألمان ببعضهم، ويتعلّمون من بعضهم، ويزدادون قربًا من بعضهم بطرق ملموسة وقابلة للقياس.</p>
+            <p class="section-label">مهمتنا:</p>
+            <p class="statement">إنشاء مساحات ولقاءات وفعاليات آمنة ومرحِّبة بين الثقافات، تساعد الناس على النموّ في فهم
+                بعضهم بعضًا وتقدير بعضهم بعضًا، مهما اختلفت ثقافاتهم.</p>
 
-    <p class="section-label">قيمنا الأساسية</p>
-    <p class="values-row">
-      الرحمة <span class="sep">&middot;</span> الانتماء <span class="sep">&middot;</span> التنوّع <span class="sep">&middot;</span> الخدمة <span class="sep">&middot;</span> المصالحة
-    </p>
+            <p class="section-label">رؤيتنا:</p>
+            <p class="statement">في كل حيّ (Bezirk) من أحياء برلين، نعمل على أن تنشأ شراكات يرحّب فيها غير الألمان
+                والألمان ببعضهم، ويتعلّمون من بعضهم، ويزدادون قربًا من بعضهم بطرق ملموسة وقابلة للقياس.</p>
 
-    <p class="section-label">الشراكات</p>
-    <p class="partnerships-list">
-      <span class="dist">فايسنزيه</span> : <bdi>Envision Berlin</bdi><br>
-      <span class="dist">نويكولن</span> : <bdi>Evangelische Freie Gemeinde Hasenheide</bdi><br>
-      <span class="dist">شونيبرغ</span> : <bdi>Connections Cafe, Vida Abundante MAKD</bdi><br>
-      <span class="dist">كرويتسبرغ</span> : <bdi>Baytna Begegnungszentrum</bdi><br>
-      <span class="dist">دالم</span> : <bdi>Crossway Berlin</bdi>
-    </p>
+            <p class="section-label">قيمنا الأساسية</p>
+            <p class="values-row">
+                الرحمة <span class="sep">&middot;</span> الانتماء <span class="sep">&middot;</span> التنوّع <span
+                    class="sep">&middot;</span> الخدمة <span class="sep">&middot;</span> المصالحة
+            </p>
 
-    <p class="welcome">أهلاً وسهلاً &mdash; Willkommen</p>
-  </div>
+            <p class="section-label">الشراكات</p>
+            <p class="partnerships-list">
+                <span class="dist">فايسنزيه</span> : <bdi>Envision Berlin</bdi><br>
+                <span class="dist">نويكولن</span> : <bdi>Evangelische Freie Gemeinde Hasenheide</bdi><br>
+                <span class="dist">شونيبرغ</span> : <bdi>Connections Cafe, Vida Abundante MAKD</bdi><br>
+                <span class="dist">كرويتسبرغ</span> : <bdi>Baytna Begegnungszentrum</bdi><br>
+                <span class="dist">دالم</span> : <bdi>Crossway Berlin</bdi>
+            </p>
 
-  <a
-            href="https://linktr.ee/lighthouseberlin"
-            target="_blank"
-            rel="noopener noreferrer"
-            class="link-button"
-            aria-label="زيارة Lighthouse Berlin على Linktree"
-        >
-            <svg
-                xmlns="http://www.w3.org/2000/svg"
-                width="22"
-                height="22"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-            >
-                <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
-                <path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
+            <p class="welcome">أهلاً وسهلاً &mdash; Willkommen</p>
+        </div>
+
+        <a href="https://linktr.ee/lighthouseberlin" target="_blank" rel="noopener noreferrer" class="link-button"
+            aria-label="زيارة Lighthouse Berlin على Linktree">
+            <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 24 24" fill="none"
+                stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.07 0l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71" />
+                <path d="M14 11a5 5 0 0 0-7.07 0l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71" />
             </svg>
         </a>
 
-</section>
+    </section>
+
+    <script src="assets/script.js"></script>
 
 </body>
+
 </html>
