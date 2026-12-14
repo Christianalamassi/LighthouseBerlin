@@ -106,6 +106,15 @@ body {
     color: var(--gold);
 }
 
+.partnerships-list a {
+  color: #8ab4f8;
+  text-decoration: underline;
+}
+.partnerships-list a:hover {
+  color: #aecbfa;
+  text-decoration: none;
+}
+
 .welcome {
     margin-top: 34px;
     font-family: var(--heading);
